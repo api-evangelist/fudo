@@ -74,25 +74,25 @@ Everything profiled for Fudo is published on APIs.io rather than in this reposit
 
 ### APIs (19)
 
-- [Fudo Customers API](https://apis.io/apis/fudo/fudo-customers-api/) — The Customers API from Fudo — 2 operation(s) for customers.
-- [Fudo Discounts API](https://apis.io/apis/fudo/fudo-discounts-api/) — The Discounts API from Fudo — 2 operation(s) for discounts.
-- [Fudo Expense Categories API](https://apis.io/apis/fudo/fudo-expense-categories-api/) — The Expense Categories API from Fudo — 2 operation(s) for expense categories.
-- [Fudo Expenses API](https://apis.io/apis/fudo/fudo-expenses-api/) — The Expenses API from Fudo — 2 operation(s) for expenses.
-- [Fudo Ingredients API](https://apis.io/apis/fudo/fudo-ingredients-api/) — The Ingredients API from Fudo — 2 operation(s) for ingredients.
-- [Fudo Items API](https://apis.io/apis/fudo/fudo-items-api/) — The Items API from Fudo — 2 operation(s) for items.
-- [Fudo Kitchens API](https://apis.io/apis/fudo/fudo-kitchens-api/) — The Kitchens API from Fudo — 2 operation(s) for kitchens.
-- [Fudo Payment Methods API](https://apis.io/apis/fudo/fudo-payment-methods-api/) — The Payment Methods API from Fudo — 2 operation(s) for payment methods.
-- [Fudo Payments API](https://apis.io/apis/fudo/fudo-payments-api/) — The Payments API from Fudo — 2 operation(s) for payments.
-- [Fudo Product Categories API](https://apis.io/apis/fudo/fudo-product-categories-api/) — The Product Categories API from Fudo — 2 operation(s) for product categories.
-- [Fudo Product Modifiers API](https://apis.io/apis/fudo/fudo-product-modifiers-api/) — The Product Modifiers API from Fudo — 2 operation(s) for product modifiers.
-- [Fudo Products API](https://apis.io/apis/fudo/fudo-products-api/) — The Products API from Fudo — 2 operation(s) for products.
-- [Fudo Providers API](https://apis.io/apis/fudo/fudo-providers-api/) — The Providers API from Fudo — 2 operation(s) for providers.
-- [Fudo Roles API](https://apis.io/apis/fudo/fudo-roles-api/) — The Roles API from Fudo — 2 operation(s) for roles.
-- [Fudo Rooms API](https://apis.io/apis/fudo/fudo-rooms-api/) — The Rooms API from Fudo — 2 operation(s) for rooms.
-- [Fudo Sales API](https://apis.io/apis/fudo/fudo-sales-api/) — The Sales API from Fudo — 2 operation(s) for sales.
-- [Fudo Subitems API](https://apis.io/apis/fudo/fudo-subitems-api/) — The Subitems API from Fudo — 1 operation(s) for subitems.
-- [Fudo Tables API](https://apis.io/apis/fudo/fudo-tables-api/) — The Tables API from Fudo — 2 operation(s) for tables.
-- [Fudo Users API](https://apis.io/apis/fudo/fudo-users-api/) — The Users API from Fudo — 2 operation(s) for users.
+- [Fudo Customers API](https://apis.io/apis/fudo/fudo-customers-api/) — The Customers API from Fudo, for customers.
+- [Fudo Discounts API](https://apis.io/apis/fudo/fudo-discounts-api/) — The Discounts API from Fudo, for discounts.
+- [Fudo Expense Categories API](https://apis.io/apis/fudo/fudo-expense-categories-api/) — The Expense Categories API from Fudo, for expense categories.
+- [Fudo Expenses API](https://apis.io/apis/fudo/fudo-expenses-api/) — The Expenses API from Fudo, for expenses.
+- [Fudo Ingredients API](https://apis.io/apis/fudo/fudo-ingredients-api/) — The Ingredients API from Fudo, for ingredients.
+- [Fudo Items API](https://apis.io/apis/fudo/fudo-items-api/) — The Items API from Fudo, for items.
+- [Fudo Kitchens API](https://apis.io/apis/fudo/fudo-kitchens-api/) — The Kitchens API from Fudo, for kitchens.
+- [Fudo Payment Methods API](https://apis.io/apis/fudo/fudo-payment-methods-api/) — The Payment Methods API from Fudo, for payment methods.
+- [Fudo Payments API](https://apis.io/apis/fudo/fudo-payments-api/) — The Payments API from Fudo, for payments.
+- [Fudo Product Categories API](https://apis.io/apis/fudo/fudo-product-categories-api/) — The Product Categories API from Fudo, for product categories.
+- [Fudo Product Modifiers API](https://apis.io/apis/fudo/fudo-product-modifiers-api/) — The Product Modifiers API from Fudo, for product modifiers.
+- [Fudo Products API](https://apis.io/apis/fudo/fudo-products-api/) — The Products API from Fudo, for products.
+- [Fudo Providers API](https://apis.io/apis/fudo/fudo-providers-api/) — The Providers API from Fudo, for providers.
+- [Fudo Roles API](https://apis.io/apis/fudo/fudo-roles-api/) — The Roles API from Fudo, for roles.
+- [Fudo Rooms API](https://apis.io/apis/fudo/fudo-rooms-api/) — The Rooms API from Fudo, for rooms.
+- [Fudo Sales API](https://apis.io/apis/fudo/fudo-sales-api/) — The Sales API from Fudo, for sales.
+- [Fudo Subitems API](https://apis.io/apis/fudo/fudo-subitems-api/) — The Subitems API from Fudo, for subitems.
+- [Fudo Tables API](https://apis.io/apis/fudo/fudo-tables-api/) — The Tables API from Fudo, for tables.
+- [Fudo Users API](https://apis.io/apis/fudo/fudo-users-api/) — The Users API from Fudo, for users.
 
 ### Published properties
 
@@ -103,6 +103,18 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Model Context Protocol servers that expose the API to agents.
 
 - [fudo](https://apis.io/servers/fudo/fudo/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Fudo Agentic Access](https://apis.io/agentic-access/fudo/fudo-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Fudo Context](https://apis.io/jsonld/fudo/fudo-context/)
 
 #### Collections (19)
 
@@ -134,6 +146,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Fudo Openapi Overlay](https://apis.io/overlays/fudo/fudo-openapi-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Fudo API Rules](https://apis.io/rules/fudo/fudo-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -145,7 +163,7 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://fu.do)
+- [Website](https://dev.fu.do/)
 - [Documentation](https://dev.fu.do/api/)
 - [API reference](https://dev.fu.do/api/)
 - [Pricing](https://fu.do/es/precios/)
@@ -157,18 +175,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 43.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 50.1 |
-| Contract governance | 4.5 |
+| Contract quality | 61.8 |
+| Contract governance | 18.2 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 44.7 |
+| Access clarity | 51.1 |
 
-**Agent readiness 21.2** — agent-aware
+**Agent readiness 25.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -191,8 +209,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.3** — Payments
+**Regulatory alignment 17.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fudo/](https://apis.io/providers/fudo/).
 
