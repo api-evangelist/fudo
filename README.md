@@ -74,7 +74,6 @@ Everything profiled for Fudo is published on APIs.io rather than in this reposit
 
 ### APIs (19)
 
-- [Fudo Customers API](https://apis.io/apis/fudo/fudo-customers-api/) — The Customers API from Fudo, for customers.
 - [Fudo Discounts API](https://apis.io/apis/fudo/fudo-discounts-api/) — The Discounts API from Fudo, for discounts.
 - [Fudo Expense Categories API](https://apis.io/apis/fudo/fudo-expense-categories-api/) — The Expense Categories API from Fudo, for expense categories.
 - [Fudo Expenses API](https://apis.io/apis/fudo/fudo-expenses-api/) — The Expenses API from Fudo, for expenses.
@@ -93,6 +92,7 @@ Everything profiled for Fudo is published on APIs.io rather than in this reposit
 - [Fudo Subitems API](https://apis.io/apis/fudo/fudo-subitems-api/) — The Subitems API from Fudo, for subitems.
 - [Fudo Tables API](https://apis.io/apis/fudo/fudo-tables-api/) — The Tables API from Fudo, for tables.
 - [Fudo Users API](https://apis.io/apis/fudo/fudo-users-api/) — The Users API from Fudo, for users.
+- [Fudo Customers API](https://apis.io/apis/fudo/fudo-customers-api/) — The Customers API from Fudo, for customers.
 
 ### Published properties
 
@@ -158,6 +158,12 @@ Authentication, trust centre, and vulnerability disclosure.
 
 - [Fudo Authentication](https://apis.io/security/fudo/fudo-authentication/)
 - [Fudo Domain Security](https://apis.io/security/fudo/fudo-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Fudo Plans Pricing](https://apis.io/plans/fudo/fudo-plans-pricing/)
 
 ## Where to find this API
 
